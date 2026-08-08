@@ -1,0 +1,37 @@
+# Credentials and local configuration
+cookies.txt
+cookies*.txt
+.env
+.env.*
+
+# Downloaded media and temporary fragments
+downloads/
+logs/
+*.log
+*.part
+*.ytdl
+*.aria2
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.aac
+*.webp
+*.jpg
+*.jpeg
+*.png
+
+# Third-party executables: download them from their official release pages
+yt-dlp
+yt-dlp.exe
+ffmpeg.exe
+ffprobe.exe
+
+# OS/editor files
+Thumbs.db
+.DS_Store
+desktop.ini
+*.tmp
